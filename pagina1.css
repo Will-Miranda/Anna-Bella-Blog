@@ -1,0 +1,40 @@
+body{
+    background: #d2d2c1 url('img/fundo.png');
+    font: 14px Arial, Helvetica, sans-serif;
+}
+
+#princ{
+    width: 900px;
+}
+
+#menu{
+    background: #c5c5b2;
+    padding: 20px;
+}
+
+#conteudo {
+    background: #e8e8d9;
+    padding: 15px;
+}
+
+#rodape{
+    text-align: center;
+}
+
+.campanha {
+    width: 500px;
+    border: 0px solid;
+    padding: 10px;
+    background: rgb(197, 192, 192);
+}
+
+a {
+    color: #4b566a;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px;
+}
+
+h2 {
+    color: gray;
+}
